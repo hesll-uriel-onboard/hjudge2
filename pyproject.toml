@@ -1,0 +1,29 @@
+[project]
+name = "hjudge"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Đặng Xuân Minh Hiếu", email = "zipdang2004@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "alembic>=1.18.4",
+    "apscheduler>=3.11.0",
+    "black>=26.1.0",
+    "coverage>=7.13.4",
+    "isort>=8.0.1",
+    "litestar[standard]>=2.21.0",
+    "psycopg2>=2.9.11",
+    "pydantic>=2.12.5",
+    "pytest>=9.0.2",
+    "requests>=2.32.5",
+    "ruff>=0.15.5",
+]
+
+[project.scripts]
+hjudge = "hjudge:main"
+
+[build-system]
+requires = ["uv_build>=0.9.27,<0.10.0"]
+build-backend = "uv_build"
